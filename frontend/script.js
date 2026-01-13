@@ -38,7 +38,7 @@ async function fetchWeatherData(location) {
     showLoading();
 
     const res = await fetch(
-      `https://ultimate-weather.onrender.com/?location=${location}`
+      `https://ultimate-weather.onrender.com/api/weather?location=${location}`
     );
 
     const data = await res.json();
