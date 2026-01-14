@@ -4,6 +4,11 @@ A modern weather application that automatically displays real-time weather infor
 
 ---
 
+### 👁️ Preview 
+<img width="2446" height="3284" alt="ultimate-weather netlify app_" src="https://github.com/user-attachments/assets/da185f7f-e096-45a6-a2d7-ec98c8e381d6" />
+
+---
+
 ## ✨ Key Features
 
 ### 📍 Location-Based Weather
@@ -67,6 +72,8 @@ A modern weather application that automatically displays real-time weather infor
 * HTML
 * CSS
 * JavaScript
+* ExpressJS
+* Nodejs
 
 ---
 
@@ -76,18 +83,3 @@ A modern weather application that automatically displays real-time weather infor
 2. Fetches real-time weather and air quality data
 3. Displays current conditions, sun & moon data
 4. Shows a 3-day forecast and AQI scale
-
----
-
-## 🎯 Future Enhancements
-
-* Manual city search option
-* Hourly weather forecast
-* Improved UI animations
-* Dark / Light mode toggle
-
----
-
-## 📄 License
-
-This project is open-source and available under the MIT License.
